@@ -1,0 +1,14 @@
+{
+  "name": "copywriter",
+  "displayName": "Copywriter",
+  "version": "1.1.0",
+  "description": "Redator publicitário e institucional em português brasileiro: copy de landing pages, anúncios, e-mails, posts, textos institucionais, CTAs e taglines, com frameworks clássicos de persuasão.",
+  "author": {
+    "name": "Durval Moreira",
+    "url": "https://github.com/durvs"
+  },
+  "homepage": "https://github.com/durvs/copywriter-skill",
+  "repository": "https://github.com/durvs/copywriter-skill",
+  "license": "MIT",
+  "keywords": ["copywriting", "marketing", "pt-br", "redacao", "publicidade"]
+}

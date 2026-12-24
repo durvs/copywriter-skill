@@ -1,0 +1,15 @@
+{
+  "name": "durvs-copywriter",
+  "description": "Skill de copywriting em português brasileiro para o Claude",
+  "owner": {
+    "name": "Durval Moreira",
+    "url": "https://github.com/durvs"
+  },
+  "plugins": [
+    {
+      "name": "copywriter",
+      "source": "./",
+      "description": "Redator publicitário e institucional em pt-BR, com frameworks clássicos de persuasão."
+    }
+  ]
+}
